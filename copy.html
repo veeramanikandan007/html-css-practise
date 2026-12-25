@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anime Fan Club</title>
+
+    <style>
+        body {
+            background-color: #f2f2f2;
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: darkblue;
+        }
+
+        .card {
+            background-color: white;
+            border: 2px solid gray;
+            border-radius: 10px;
+            padding: 20px;
+            margin-bottom: 20px;
+        }
+
+        .anime-img {
+            width: 120px;
+            height: 120px;
+            border-radius: 100px;
+        }
+
+        button {
+            background-color: blue;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            padding: 10px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background-color: green;
+        }
+
+        button:active {
+            background-color: black;
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 100%;
+        }
+
+        th, td {
+            border: 1px solid black;
+            padding: 10px;
+            text-align: center;
+        }
+
+        th {
+            background-color: lightblue;
+        }
+
+        input, select, textarea {
+            margin: 8px;
+            padding: 5px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Welcome to Anime Fan Club</h1>
+
+    <div class="card">
+        <h2>1. Naruto Uzumaki</h2>
+
+        <img src="images/naruto.jpg"
+             alt="Naruto"
+             class="anime-img">
+
+        <p>Anime: Naruto</p>
+
+        <h3>Famous Quotes</h3>
+        <ul>
+            <li>Believe it!</li>
+            <li>Never give up!</li>
+        </ul>
+
+        <button type="button">Like Naruto</button>
+    </div>
+
+    <div class="card">
+        <h2>2. Asta</h2>
+
+        <img src="images/asta.jpg"
+             alt="Asta"
+             class="anime-img">
+
+        <p>Anime: Black Clover</p>
+
+        <h3>Famous Quotes</h3>
+        <ol>
+            <li>My magic is never giving up!</li>
+            <li>I'll surpass my limits!</li>
+        </ol>
+
+        <button type="button">Like Asta</button>
+    </div>
+
+    <h2>Anime Information</h2>
+
+    <table>
+        <tr>
+            <th>Character</th>
+            <th>Anime</th>
+            <th>Power</th>
+        </tr>
+
+        <tr>
+            <td>Naruto</td>
+            <td>Naruto</td>
+            <td>Rasengan</td>
+        </tr>
+
+        <tr>
+            <td>Asta</td>
+            <td>Black Clover</td>
+            <td>Anti Magic</td>
+        </tr>
+    </table>
+
+    <h2>Join Our Anime Fan Club</h2>
+
+    <form>
+        <label for="name">Name:</label>
+        <input type="text" id="name" required>
+        <br>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" required>
+        <br>
+
+        <h3>Select Gender</h3>
+
+        <input type="radio" name="gender" id="male">
+        <label for="male">Male</label>
+
+        <input type="radio" name="gender" id="female">
+        <label for="female">Female</label>
+
+        <h3>Favorite Anime</h3>
+
+        <select name="anime">
+            <option>Naruto</option>
+            <option>Black Clover</option>
+            <option>One Piece</option>
+        </select>
+
+        <h3>Favorite Genres</h3>
+
+        <input type="checkbox" id="action">
+        <label for="action">Action</label>
+
+        <input type="checkbox" id="adventure">
+        <label for="adventure">Adventure</label>
+
+        <h3>Why do you love anime?</h3>
+
+        <textarea placeholder="Enter your answer"></textarea>
+        <br><br>
+
+        <button type="submit">Register</button>
+    </form>
+
+    <p>
+        <a href="https://www.crunchyroll.com/"
+           target="_blank"
+           rel="noopener noreferrer">
+            Explore Anime
+        </a>
+    </p>
+
+</body>
+</html>
